@@ -23,7 +23,7 @@ body {
     text-align: center;
     font-family: "Dokdo", system-ui;
     font-weight: bold;
-    font-size: larger;
+    font-size: x-large;
     line-height: 200%;
     margin-top: 2%;
 }
@@ -155,11 +155,16 @@ p a {
     font-weight: bold;
 }
 
-a:hover, a:focus {
+h4 a {
+    border-bottom: 1.2px solid #533936;
+    padding: 0 5em 0.2em 5em;
+}
+
+/* a:hover, a:focus {
     background-color: #c1b0a8;
     text-decoration: underline 1.8px;
 
     padding: 3.7px;
     border-radius: 9px;
     font-weight: bold;
-}
+} */
