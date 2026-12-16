@@ -77,13 +77,15 @@ p {
     line-height: 1.563em;
 }
 
-h3 {    
+h3 {
     color: #533936;
     text-align: center;
     font-size: 2em;
     font-weight: 700;
+}
 
-    padding: 3.438em 2% 1.25em 2%;
+.title h3 {    
+    padding: 2em 2% 0.5em 2%;
 }
 
 h4 {
@@ -158,6 +160,22 @@ p a {
 h4 a {
     border-bottom: 0.04687em solid #533936;
     padding: 0 5em 0.2em 5em;
+}
+
+.final_grade, .final_grade a {
+    color:#533936;
+    text-decoration: underline;
+    padding-top: 2em;
+    
+}
+
+.final_grade a:hover, a:focus {
+    background-color: #c1b0a8;
+    text-decoration: underline 1.8px;
+
+    padding: 3.7px;
+    border-radius: 9px;
+    font-weight: bold;
 }
 
 .final p {
