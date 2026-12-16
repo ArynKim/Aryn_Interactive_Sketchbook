@@ -170,18 +170,22 @@ footer {
 
   .navbar {
     flex-direction: column;
-    font-size: 100%;
+    font-size: 105%;
   }
 
   h3 {
     font-size: 1.75em;
     
-    padding-top: 1.35em;
-    padding-bottom: 0.3em;
+    padding-top: 1.6em;
+    padding-bottom: 0.5em;
     }
 
+  .projectsOne, .projectsOne h4 {
+    text-align: center;
+  }
+
   .projectsOne, .reflection p{
-    padding-left: 5%;
+    padding-left: 6%;
     padding-right: 6%;
   }
     .projectsOne {

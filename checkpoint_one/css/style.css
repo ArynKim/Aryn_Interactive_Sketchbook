@@ -15,8 +15,8 @@ body {
     color: #533936;
     background-color: #e7dfd7;
     font-family: 'Barlow', sans-serif;
-    font-size: 16px;
-    letter-spacing: 0.15px;
+    font-size: 1em;
+    letter-spacing: 0.009em;
 }
 
 .header {
@@ -41,7 +41,7 @@ body {
     font-family: 'Barlow', sans-serif;
     background-color: #533936;
     color: #f6f1ed;
-    font-size: 15px;
+    font-size: 0.938em;
     font-weight: 600;
 
     display: flex;
@@ -52,17 +52,17 @@ body {
     align-items: center;
 
     gap: 8%;
-    padding: 4px;
+    padding: 0.25em;
 }
 
 .navbar a:hover, a:focus {
     background-color: #c1b0a8;
     color: #533936;
     font-weight: 600;
-    text-decoration: underline 1.8px;
+    text-decoration: underline 0.113em;
 
-    padding: 4px;
-    border-radius: 9px;
+    padding: 0.25em;
+    border-radius: 0.563em;
 }
 
 /* Content */
@@ -73,17 +73,17 @@ section {
 }
 
 p {
-    text-indent: 30px;
-    line-height: 25px;
+    text-indent: 1.875em;
+    line-height: 1.563em;
 }
 
 h3 {    
     color: #533936;
     text-align: center;
-    font-size: 32px;
+    font-size: 2em;
     font-weight: 700;
 
-    padding: 55px 2% 20px 2%;
+    padding: 3.438em 2% 1.25em 2%;
 }
 
 h4 {
@@ -97,7 +97,7 @@ h4 {
 }
 
 h5 {
-    font-size: 20px;
+    font-size: 1.25em;
     text-align: center;
     padding: 0.5rem;
     /*text-decoration: underline;
@@ -120,7 +120,7 @@ img {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 3px;
+    gap: 0.188em;
 }
 
 .pics img {
@@ -130,7 +130,7 @@ img {
 
 code {
     background-color: #f6f1ed;
-    padding: 2px;
+    padding: 0.125em;
     font-size: smaller;
 }
 
@@ -150,14 +150,22 @@ article img {
 p a {
     color:#533936;
     text-decoration: none;
-    padding: 3.7px;
+    padding: 0.231em;
 
     font-weight: bold;
 }
 
 h4 a {
-    border-bottom: 1.2px solid #533936;
+    border-bottom: 0.04687em solid #533936;
     padding: 0 5em 0.2em 5em;
+}
+
+.final p {
+    text-align: center;
+}
+
+.final .reflection p{
+    text-align: initial;
 }
 
 /* a:hover, a:focus {
