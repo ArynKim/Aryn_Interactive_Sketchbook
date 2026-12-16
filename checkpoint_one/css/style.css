@@ -85,7 +85,7 @@ h3 {
 }
 
 .title h3 {    
-    padding: 2em 2% 0.5em 2%;
+    padding: 1em 2% 0.1em 2%;
 }
 
 h4 {
@@ -165,8 +165,7 @@ h4 a {
 .final_grade, .final_grade a {
     color:#533936;
     text-decoration: underline;
-    padding-top: 2em;
-    
+    padding-top: 4em;
 }
 
 .final_grade a:hover, a:focus {
